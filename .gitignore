@@ -1,0 +1,151 @@
+# ============================================
+# Study_C 仓库 .gitignore
+# 原则：只保留"源代码 + 笔记 + 项目定义文件"，
+#      所有"编译产物 / 本地配置 / 隐私文件 / 系统文件"一律忽略
+# ============================================
+
+# ---------- 1. 编译产生的文件（C 代码编译产物） ----------
+# 这些文件每次编译都会重新生成，无需入库
+*.o
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.lib
+*.a
+*.dll
+*.so
+*.dylib
+*.out
+
+# VS / CMake 常见编译产物目录
+/x64/
+/Debug/
+/Release/
+/Build/
+/build/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake-build-*/
+
+# ---------- 2. Visual Studio 本地文件（.vs / 用户配置 / 临时缓存） ----------
+# 这些是"每个开发者本地机器"产生的，公开到远程仓库没意义还可能泄露本机信息
+.vs/
+.vscode/
+*.user
+*.userOS
+*.suo
+*.sdf
+*.opensdf
+*.db
+*.aps
+*.aps
+*.ncb
+*.VC.DB
+*.VC.opendb
+ipch/
+*.tlog
+*.log
+*.idb
+*.exp
+*.map
+
+# ---------- 3. 本地路径 / 绝对路径相关的文件 ----------
+# 防止把本机绝对路径（含用户名 D:\Users\xxx）写进文件而泄露
+*.local
+*.local.json
+*.env
+*.env.local
+
+# ---------- 4. 用户本地配置 / 隐私文件 ----------
+# 这些文件可能包含"你的账号、API Key、密码、本地路径"等敏感信息，
+# 公开仓库中绝对不能出现
+*.key
+*.pem
+*.pfx
+*.p12
+*.crt
+*.pypirc
+*.npminstall.cfg
+*.npmrc
+*.pip.conf
+credentials.json
+*.credentials
+config.local.json
+*.ini.local
+# 各种 IDE / 工具本地配置（如 VS Code 的 secretStorage）
+.DS_Store
+
+# ---------- 5. 操作系统产生的系统文件 ----------
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msp
+*.msm
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.swp
+.swo
+
+# ---------- 6. 编辑器 / IDE 产生的临时文件 ----------
+*~
+*.autosave
+*.swp
+*.swo
+*.idb
+*.db
+*.log
+*.tmp
+*.bak
+*.backup
+*.old
+.orig
+
+# ---------- 7. 日志与临时数据 ----------
+*.log
+logs/
+*.err
+
+# ---------- 8. 打包 / 压缩产物（防止误传大文件） ----------
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# ---------- 9. 测试 / 缓存目录（如后续加） ----------
+.cache/
+__pycache__/
+node_modules/
+dist/
+out/
+coverage/
+
+# ---------- 10. 文档 / 草稿类（防止误传草稿） ----------
+# 如果笔记有未整理完的草稿，可单独放 /drafts/ 并忽略
+/drafts/
+*.draft
+*.wip
+*.todo
+
+# ============================================
+# 关于本仓库"需要保留"的文件（供你参考，不会写入忽略）：
+#   - Code_Study_C/*.c           源代码
+#   - Code_Study_C/*.slnx        项目文件
+#   - Code_Study_C/*.vcxproj*    项目定义文件（含 .filters / .user？.user 已忽略）
+#   - Notes_Study_C/*.md         笔记
+#   - README.md / CLAUDE.md      文档
+# 以上这些不在忽略列表中，会正常推送
+# ============================================
