@@ -28,6 +28,14 @@
 /CMakeCache.txt
 /cmake-build-*/
 
+# VS 编译产生的中间产物（带 .obj.enc / .dt.module.json 等后缀的加密/调试产物）
+# 这些在 x64/Debug/ 下生成，扩展名不常见（.enc、.json.command），上面的 /x64/ 已覆盖，这里补充按扩展名忽略以防漏网
+*.obj.enc
+*.enc
+*.dt.d.json
+*.dt.module.json
+*.command
+
 # ---------- 2. Visual Studio 本地文件（.vs / 用户配置 / 临时缓存） ----------
 # 这些是"每个开发者本地机器"产生的，公开到远程仓库没意义还可能泄露本机信息
 .vs/
