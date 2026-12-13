@@ -35,8 +35,41 @@
 //	return 0;
 //}
 // \r回车(光标回到行首，继续打印会进行覆盖)
-int main()
-{
-	printf("abc\rdef");
-	return 0;
-}
+//int main()
+//{
+//	printf("abc\rdef");
+//	return 0;
+//}
+// \t水平制表符
+//int main()
+//{
+//	printf("a\tbc\tdef");	//A到b距离为3、c到d距离为2（加上自己一共一个制表位）
+//	return 0;
+//}
+// \ddd八进制表示字符
+//int main()
+//{
+//	printf("%c\n", 'X');	//输出字符'X'
+//	printf("%c\n", 88);	    //输出字符'X'，因为88是字符'X'的ASCII码值(10进制)
+//	printf("%c\n", '\130');	//输出字符'X'，因为'\130'是字符'X'的八进制表示
+//	printf("\n");	        //输出换行符
+//	printf("%c\n", '0');	//输出字符'0'
+//	printf("%c\n", '\x30');	//输出字符'0'，因为'\x30'是字符'0'的十六进制表示
+//	return 0;
+//}
+// 说明首位为零的数字是八进制数
+//int main()
+//{
+//	printf("%d\n", 71);		// 输出71的十进制表示
+//	printf("%d\n", 071);	// 输出71的八进制表示，071是八进制数，等于十进制的57
+//	return 0;
+//}
+// 补充内容：使用strlen(string length)函数查看字符串长度
+//#include<string.h>
+
+//int main()
+//{
+//	int len = strlen("c;\test\16\test.c");
+//	printf("%d\n",len);
+//	return 0;
+//}
