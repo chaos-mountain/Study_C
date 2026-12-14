@@ -63,14 +63,14 @@
 //}
 
 // 使用sizeof计算各个表达式的长度（字节Byte）2
-int main()
-{
-	short s = 12;
-	int b = 10;
-	printf("%zu\n", sizeof(s = b + 1));
-	printf("s = %d\n", s);
-
-	printf("\a");
-	return 0;
-}
+//int main()
+//{
+//	short s = 12;
+//	int b = 10;
+//	printf("%zu\n", sizeof(s = b + 1));
+//	printf("s = %d\n", s);
+//
+//	printf("\a");
+//	return 0;
+//}
 
