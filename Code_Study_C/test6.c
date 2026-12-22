@@ -1,3 +1,5 @@
+﻿#define _CRT_SECURE_NO_WARNINGS
+
 #include<stdio.h>
 
 // 单目操作符a++

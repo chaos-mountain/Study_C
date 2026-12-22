@@ -1,5 +1,5 @@
+﻿#define _CRT_SECURE_NO_WARNINGS
 #include<stdio.h>
-
 // 验证字符串的末尾隐藏放着一个"\0"字符(F10-调试-监视(添加要监视的项example1、example2))。
 //int main()
 //{
@@ -133,9 +133,61 @@
 //}
 
 // 字符串精度
-int main()
-{
-	printf("%.2s\n", "abcdefg");    // 输出"ab"，只输出字符串的前两位
-    printf("%.3s\n", "abcdefg");
-    return 0;
-}
+//int main()
+//{
+//	printf("%.2s\n", "abcdefg");    // 输出"ab"，只输出字符串的前两位
+//    printf("%.3s\n", "abcdefg");
+//    return 0;
+//}
+
+//	scanf函数
+//int main()
+//{
+//    int score = 0;
+//    printf("请输入你的成绩：");
+//    scanf("%d", &score);
+//    printf("你的成绩是：%d\n", score);
+//    return 0;
+//}
+
+// scanf函数输入多个变量
+//int main()
+//{
+//    int i = 0;
+//    int j = 0;
+//    float x = 0;
+//    float y = 0;
+//    printf("请输入i、j、x、y的值：");
+//    scanf("%d%d%f%f", &i, &j, &x, &y);
+//    printf("i = %d\n", i);
+//    printf("j = %d\n", j);
+//    printf("x = %f\n", x);
+//    printf("y = %f\n", y);
+//    return 0;
+//}
+
+//	scanf函数的返回值
+//int main()
+//{
+//    int a = 0;
+//    int b = 0;
+//    float f = 0.0f;
+//    int r = scanf("%d %d %f", &a, &b, &f);
+//
+//    printf("a=%d b=%d f=%f\n", a, b, f);
+//    printf("r = %d\n", r);
+//    return 0;
+//}
+
+// scanf函数返回值的使用实例
+// int main()
+// {
+// 	int a = 0;
+// 	int b = 0;
+//     while (scanf("%d%d",&a,&b) == 2)
+//     {
+// 		int c = a + b;
+//         printf("%d + %d = %d\n",a,b,c);
+//     }
+// 	return 0;
+// }

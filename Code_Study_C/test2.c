@@ -1,4 +1,4 @@
-#include<stdio.h>	// 预处理指令，告诉编译器在编译之前包含标准输入输出头文件stdio.h，以便使用其中的函数和宏定义。（std--standard标准、i--input输入、o--output输出，stdio指"标准输入输出"）
+﻿#include<stdio.h>	// 预处理指令，告诉编译器在编译之前包含标准输入输出头文件stdio.h，以便使用其中的函数和宏定义。（std--standard标准、i--input输入、o--output输出，stdio指"标准输入输出"）
 //
 //int main()	//函数头，下方大括号整体为函数体。（int为返回类型，main为函数名，（）中为参数列表）
 //{
