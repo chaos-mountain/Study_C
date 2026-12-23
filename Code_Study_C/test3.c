@@ -191,3 +191,26 @@
 //     }
 // 	return 0;
 // }
+
+//	赋值忽略符
+// 没有添加赋值忽略符：
+//int main()
+//{
+//	int a = 0;
+//	int b = 0;
+//	scanf("%d%d", &a, &b);
+//	printf("a = %d\nb = %d", a, b);
+//	return 0;
+//}
+//	对比：
+// 添加赋值忽略符：
+//int main()
+//{
+//	int a = 0;
+//	int b = 0;
+//	int r = 0;
+//	r = scanf("%d%*c%d", &a, &b);	// 丢弃a、b之间读取到的字符
+//	printf("a = %d\nb = %d\n", a, b);
+//	printf("%d", r);	// 打印读取到的结果
+//	return 0;
+//}
